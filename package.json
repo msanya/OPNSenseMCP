@@ -102,6 +102,7 @@
     "vitest": "^4.1.9"
   },
   "overrides": {
-    "esbuild": "^0.28.2"
+    "esbuild": "^0.28.2",
+    "vite": "8.3.7"
   }
 }
